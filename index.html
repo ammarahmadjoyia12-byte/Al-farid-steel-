@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Farid Steel & Iron Workers</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#111;color:white}
+:root{--orange:#ff8c00}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:#191919;flex-wrap:wrap;gap:12px}
+.logo{font-size:23px;font-weight:bold;color:orange}
+nav a{color:white;text-decoration:none;margin:8px}
+button{cursor:pointer}
+.lang{background:orange;padding:10px;border:0;border-radius:6px;font-weight:bold}
+.hero{min-height:85vh;display:flex;align-items:center;padding:50px 8%;background:linear-gradient(90deg,#000d,#0005),url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1500&q=80') center/cover}
+.hero h1{font-size:48px;margin-bottom:20px}
+.hero h1 span{color:orange}
+.hero p{line-height:1.8;color:#ddd;font-size:18px;max-width:600px}
+.btn{display:inline-block;background:orange;color:black;padding:13px 20px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:20px}
+section{padding:65px 7%}
+.services,.gallery{background:#1a1a1a}
+.title{text-align:center;font-size:34px;margin-bottom:15px}
+.title span{color:orange}
+.desc{text-align:center;color:#bbb;margin-bottom:35px;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#252525;border-radius:10px;overflow:hidden;border:1px solid #333}
+.card img{width:100%;height:200px;object-fit:cover}
+.card h3{color:orange;padding:14px}
+.card p{padding:0 14px 20px;color:#ccc;line-height:1.6}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about img{width:100%;border-radius:12px}
+.about p{color:#ccc;line-height:1.9}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:10px}
+.contactbox{max-width:650px;margin:auto;text-align:center;background:#252525;padding:30px;border-radius:12px}
+.contactbox p{margin:15px;line-height:1.8}
+.contactbox a{color:orange;text-decoration:none}
+.upload{margin-top:30px;text-align:center;border:2px dashed #666;padding:25px;border-radius:10px}
+footer{text-align:center;background:#080808;padding:25px;color:#aaa;line-height:1.8}
+footer span{color:orange}
+.whatsapp{position:fixed;bottom:18px;right:18px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
+@media(max-width:700px){
+.hero h1{font-size:36px}
+.about{grid-template-columns:1fr}
+nav{justify-content:center}
+nav a{margin:5px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">AL FARID STEEL</div>
+<div>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+<button class="lang" onclick="changeLang()">اردو / English</button>
+</nav>
+
+<header class="hero" id="home">
+<div>
+<h1><span>Al Farid</span><br>Steel & Iron Workers</h1>
+<p data-en="Professional welding, iron gates, grills, steel frames, railings, sheds, repairs and custom designs."
+data-ur="پروفیشنل ویلڈنگ، لوہے کے گیٹ، گرل، اسٹیل فریم، ریلنگ، شیڈ، مرمت اور اپنی پسند کے ڈیزائن۔">
+Professional welding, iron gates, grills, steel frames, railings, sheds, repairs and custom designs.
+</p>
+<a class="btn" href="#services" data-en="Our Services" data-ur="ہماری سروسز">Our Services</a>
+</div>
+</header>
+
+<section class="services" id="services">
+<h2 class="title">Our <span>Services</span></h2>
+<p class="desc" data-en="Quality steel and welding services for your home and business."
+data-ur="آپ کے گھر اور کاروبار کے لیے معیاری اسٹیل اور ویلڈنگ کی خدمات۔">
+Quality steel and welding services for your home and business.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=80">
+<h3>Iron Gates | لوہے کے گیٹ</h3>
+<p>Strong and beautiful iron gates made to order.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80">
+<h3>Doors & Grills | دروازے اور گرل</h3>
+<p>Custom steel doors and safety grills.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80">
+<h3>Window Grills | کھڑکیوں کی گرل</h3>
+<p>Stylish and secure window grill designs.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80">
+<h3>Stair Railing | سیڑھیوں کی ریلنگ</h3>
+<p>Strong metal railings and handrails.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=80">
+<h3>Sheds & Roofing | شیڈ اور چھت</h3>
+<p>Steel sheds, roofs and structural fabrication.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f6c7a2b?auto=format&fit=crop&w=700&q=80">
+<h3>Steel Frames | اسٹیل فریم</h3>
+<p>Reliable steel frames and metal structures.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=80">
+<h3>Repairing | مرمت</h3>
+<p>Repair and maintenance of iron and steel items.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=80">
+<h3>Custom Designs | اپنی پسند کے ڈیزائن</h3>
+<p>Custom welding and metal designs as you like.</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<div>
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80">
+</div>
+<div>
+<h2 class="title">About <span>Al Farid</span></h2>
+<p data-en="Al Farid Steel & Iron Workers provides professional welding, gates, grills, railings, sheds, frames, repairs and custom metal designs. Our goal is strong work and customer satisfaction."
+data-ur="ال فرید اسٹیل اینڈ آئرن ورکرز پروفیشنل ویلڈنگ، گیٹ، گرل، ریلنگ، شیڈ، فریم، مرمت اور اپنی پسند کے ڈیزائن کا کام کرتے ہیں۔ ہمارا مقصد مضبوط کام اور گاہک کی خوشی ہے۔">
+Al Farid Steel & Iron Workers provides professional welding, gates, grills, railings, sheds, frames, repairs and custom metal designs.
+</p>
+<a class="btn" href="#contact">Contact Us</a>
+</div>
+</section>
+
+<section class="gallery" id="gallery">
+<h2 class="title">Work <span>Gallery</span></h2>
+<p class="desc">Our steel, iron and welding work.</p>
+
+<div class="grid" id="galleryGrid">
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f6c7a2b?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80">
+</div>
+
+<div class="upload">
+<h3>Add Your Own Work Photos | اپنی تصاویر لگائیں</h3>
+<p>Select photos to preview in gallery</p>
+<input type="file" accept="image/*" multiple onchange="addPhotos(event)">
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact <span>Us</span></h2>
+<p class="desc">Call us or order on WhatsApp.</p>
+
+<div class="contactbox">
+<h2 style="color:orange">Al Farid Steel & Iron Workers</h2>
+<p>Owner: Muhammad Ahmad</p>
+<p>Phone: <a href="tel:03017256072">0301-7256072</a></p>
+<p>Phone: <a href="tel:03464882053">0346-4882053</a></p>
+<p>Address: Nawab Cold Store, One Shop in Front</p>
+
+<a class="btn" href="https://wa.me/923017256072" target="_blank">Order on WhatsApp</a>
+<br>
+<a class="btn" href="tel:03017256072">Call Now</a>
+<br>
+<a class="btn" href="tel:03464882053">Call Second Number</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 <span>Al Farid Steel & Iron Workers</span></p>
+<p>Quality Welding • Steel • Iron • Custom Designs</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/923017256072" target="_blank">WhatsApp</a>
+
+<script>
+let lang="en";
+
+function changeLang(){
+const items=document.querySelectorAll("[data-en][data-ur]");
+if(lang==="en"){
+lang="ur";
+document.body.style.direction="rtl";
+items.forEach(el=>el.innerText=el.getAttribute("data-ur"));
+}else{
+lang="en";
+document.body.style.direction="ltr";
+items.forEach(el=>el.innerText=el.getAttribute("data-en"));
+}
+}
+
+function addPhotos(event){
+const grid=document.getElementById("galleryGrid");
+Array.from(event.target.files).forEach(file=>{
+if(!file.type.startsWith("image/"))return;
+const img=document.createElement("img");
+img.src=URL.createObjectURL(file);
+img.alt="My Welding Work";
+grid.appendChild(img);
+});
+}
+</script>
+
+</body>
+</html>
